@@ -1,0 +1,100 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f4ff;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.calculator {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(26, 47, 255, 0.15);
+  padding: 24px;
+  width: 340px;
+}
+
+/* TITLE */
+.calc-title {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #1a2fff;
+  margin-bottom: 16px;
+}
+
+/* DISPLAY */
+.display {
+  background: #0d1640;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  text-align: right;
+}
+
+.display .expression {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.45);
+  min-height: 20px;
+  margin-bottom: 6px;
+  word-break: break-all;
+}
+
+.display .result {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  word-break: break-all;
+}
+
+/* BUTTON GRID */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  padding: 18px 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s, box-shadow 0.1s, background 0.15s;
+}
+
+button:active { transform: scale(0.94); }
+
+/* Number buttons */
+.btn-num { background: #f0f4ff; color: #0d1640; }
+.btn-num:hover { background: #dde6ff; }
+
+/* Operator buttons */
+.btn-op {
+  background: #1a2fff;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(26, 47, 255, 0.3);
+}
+.btn-op:hover { background: #0d1640; }
+
+/* Equals button */
+.btn-eq {
+  background: #0d1640;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(13, 22, 64, 0.35);
+}
+.btn-eq:hover { background: #1a2fff; }
+
+/* Clear button */
+.btn-clear { background: #ffe4e4; color: #cc0000; font-weight: 700; }
+.btn-clear:hover { background: #ffb3b3; }
+
+/* Special buttons */
+.btn-special { background: #e8eaff; color: #1a2fff; font-weight: 700; }
+.btn-special:hover { background: #c7cdff; }

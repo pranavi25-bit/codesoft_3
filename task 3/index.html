@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="calculator">
+
+    <div class="calc-title">&#128290; Calculator</div>
+
+    <!-- DISPLAY -->
+    <div class="display">
+      <div class="expression" id="expression"></div>
+      <div class="result"     id="result">0</div>
+    </div>
+
+    <!-- BUTTONS -->
+    <div class="buttons">
+
+      <!-- Row 1 -->
+      <button class="btn-clear"   onclick="clearAll()">AC</button>
+      <button class="btn-special" onclick="deleteLast()">&#9003;</button>
+      <button class="btn-special" onclick="appendToExpr('%')">%</button>
+      <button class="btn-op"      onclick="appendToExpr('/')">&#247;</button>
+
+      <!-- Row 2 -->
+      <button class="btn-num" onclick="appendToExpr('7')">7</button>
+      <button class="btn-num" onclick="appendToExpr('8')">8</button>
+      <button class="btn-num" onclick="appendToExpr('9')">9</button>
+      <button class="btn-op"  onclick="appendToExpr('*')">&#215;</button>
+
+      <!-- Row 3 -->
+      <button class="btn-num" onclick="appendToExpr('4')">4</button>
+      <button class="btn-num" onclick="appendToExpr('5')">5</button>
+      <button class="btn-num" onclick="appendToExpr('6')">6</button>
+      <button class="btn-op"  onclick="appendToExpr('-')">&#8722;</button>
+
+      <!-- Row 4 -->
+      <button class="btn-num" onclick="appendToExpr('1')">1</button>
+      <button class="btn-num" onclick="appendToExpr('2')">2</button>
+      <button class="btn-num" onclick="appendToExpr('3')">3</button>
+      <button class="btn-op"  onclick="appendToExpr('+')">+</button>
+
+      <!-- Row 5 -->
+      <button class="btn-special" onclick="toggleSign()">+/-</button>
+      <button class="btn-num"     onclick="appendToExpr('0')">0</button>
+      <button class="btn-num"     onclick="appendToExpr('.')">.</button>
+      <button class="btn-eq"      onclick="calculate()">=</button>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
